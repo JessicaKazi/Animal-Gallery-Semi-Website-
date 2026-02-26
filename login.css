@@ -1,0 +1,78 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: Nunito, sans-serif;
+    font-weight: 20px;
+    font-style: normal;
+    background-image: url(/Wallpaper/richard-horvath.jpg);
+    background-repeat: no-repeat, repeat;
+    background-size: cover;
+}
+
+form {
+    text-align: center;
+    height: 80vh;
+}
+
+.btns {
+     margin: 25px 0 0 0;
+  display: inline-block;
+  outline: 0;
+  cursor: pointer;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px 0 rgb(213 217 217 / 50%);
+  background: #FFF;
+  border: 1px solid #D5D9D9;
+  font-size: 13px;
+  height: 31px;
+  width: 80%;
+  padding: 0 11px;
+  text-align: center;
+  font-weight: 400;
+  color: #0F1111;
+ :hover{
+     background-color: #F7FAFA;
+      border-color: #D5D9D9;
+}
+}
+
+.head {
+    height: 8vh;
+    padding: 20px 0 0 0;
+    color: #2b46da;
+    border-radius: 20px;
+}
+
+.formbox {
+    margin: auto;
+    margin-top: 15vh;
+    background-color: #b8acdf;
+    border: 1px solid ;
+    border-radius: 100px;
+    width: 30vw;
+    height: 50vh;
+    background-color: #b8acdf;
+}
+
+p {
+    font-size: 20px;
+    text-align: start;
+}
+
+input {
+    width: 100%;
+    margin: 10px 0;
+    height: 25px;
+    border-radius: 20px;
+}
+
+.inputs {
+    margin: auto;
+    width: 80%;
+    height: 60%;
+    border: 2px solid #b8acdf;
+}
